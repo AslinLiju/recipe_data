@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Recipe Management</title>
+    <link rel="stylesheet" href="/static/css/index.css">
+</head>
+<body>
+    <header>
+        <h1>Recipe Data Collection</h1>
+    </header>
+    <main>
+        <section class="search-section">
+            <h2>Find Recipes</h2> 
+            <div class="search-form">
+                <label>Cuisine:</label>
+                <select id="cuisine">
+                    <option value="">All</option>
+                    <option value="italian">Italian</option>
+                    <option value="chinese">Chinese</option>
+                    <option value="mexican">Mexican</option>
+                    <option value="indian">Indian</option>
+                </select>
+                <label>Title:</label>
+                <input type="text" id="title" placeholder="Recipe title">
+                <label>Prep Time (min):</label>
+                <input type="number" id="prepTime" placeholder="Max prep time">
+                <label>Cook Time (min):</label>
+                <input type="number" id="cookTime" placeholder="Max cook time">
+                <label>Rating:</label>
+                <select id="rating">
+                    <option value="">Any</option>
+                    <option value="5">5 Stars</option>
+                    <option value="4">4+ Stars</option>
+                    <option value="3">3+ Stars</option>
+                </select>
+                <label>Serves:</label>
+                <input type="number" id="serves" placeholder="Max people to serve">
+                <button onclick="searchRecipes()">Search</button>
+                <button onclick="clearSearch()">Clear</button>
+            </div>
+        </section>
+        <section class="results-section">
+            <h2>Results</h2>
+            <div id="recipeResults">
+                <table id="recipeTable" >
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Cuisine</th>
+                            <th>Rating</th>
+                            <th>Total Time</th>
+                            <th>No. of People Serves</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recipeTableBody">
+                    </tbody>
+                </table>
+                <div id="noResults">No recipes found</div>
+            </div>
+        </section>
+    </main>
+    <script src="/static/js/index.js"></script>
+</body>
+</html>

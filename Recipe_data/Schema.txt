@@ -1,0 +1,5 @@
+create database recipe_db;
+
+create table recipes(id int not null auto increment,cuisine(varchar), title(varchar), rating(float), prep_time(int), cook_time(int), total_time(int), description(text), nutrients(json), serves(varchar));
+
+insert into recipes (cuisine) values(load_file(.....json));

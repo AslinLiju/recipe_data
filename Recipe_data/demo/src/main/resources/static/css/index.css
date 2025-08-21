@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #9f51ed42;
+}
+header {
+    background-color: #87f831;
+    color: rgb(21, 20, 20);
+    padding: 20px;
+    text-align: center;
+}
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgb(141, 130, 130);
+    padding: 20px;
+    border-radius: 5px;
+}
+h1, h2 {
+    margin: 0 0 20px 0;
+}
+.search-section, .results-section {
+    margin-bottom: 30px;
+}
+.search-form {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+    align-items: center;
+}
+label {
+    font-weight: bold;
+}
+input, select {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+}
+.recipe-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+#noResults {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
